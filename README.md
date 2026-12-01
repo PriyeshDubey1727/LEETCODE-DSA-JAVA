@@ -6,6 +6,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
@@ -33,6 +34,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
 ## Stack
 |  |
