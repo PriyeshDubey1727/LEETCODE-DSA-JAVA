@@ -84,6 +84,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1472-design-browser-history) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
@@ -112,6 +113,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Simulation
 |  |
@@ -140,4 +142,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
