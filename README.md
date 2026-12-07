@@ -56,6 +56,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [1472-design-browser-history](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -98,6 +99,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -124,6 +126,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0735-asteroid-collision](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1441-build-an-array-with-stack-operations) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
