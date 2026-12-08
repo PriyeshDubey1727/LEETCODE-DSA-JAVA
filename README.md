@@ -21,6 +21,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [1472-design-browser-history](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2126-destroying-asteroids](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2126-destroying-asteroids) |
+| [2256-minimum-average-difference](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
@@ -31,6 +32,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Hash Table
 |  |
