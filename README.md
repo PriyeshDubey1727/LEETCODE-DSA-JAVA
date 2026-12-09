@@ -196,4 +196,20 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0098-validate-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
