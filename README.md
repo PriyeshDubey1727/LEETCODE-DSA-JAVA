@@ -39,6 +39,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | ------- |
 | [0001-two-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
 ## Stack
 |  |
@@ -97,6 +98,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0402-remove-k-digits](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0402-remove-k-digits) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
@@ -154,4 +156,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
+## Backtracking
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->
