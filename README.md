@@ -123,6 +123,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
+| [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Simulation
@@ -149,6 +150,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
+| [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 ## Matrix
 |  |
 | ------- |
@@ -157,6 +159,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0002-add-two-numbers) |
+| [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -189,4 +192,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1201-ugly-number-iii) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
