@@ -22,6 +22,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2126-destroying-asteroids](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2126-destroying-asteroids) |
 | [2256-minimum-average-difference](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
@@ -41,6 +42,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
+| [2295-replace-elements-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -131,6 +133,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | ------- |
 | [0735-asteroid-collision](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1441-build-an-array-with-stack-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
