@@ -8,6 +8,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | ------- |
 | [0001-two-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0042-trapping-rain-water) |
+| [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
@@ -167,6 +168,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -215,4 +217,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0098-validate-binary-search-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
