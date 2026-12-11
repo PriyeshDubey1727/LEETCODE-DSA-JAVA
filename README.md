@@ -14,6 +14,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
 | [0735-asteroid-collision](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -157,6 +158,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -223,4 +225,12 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
