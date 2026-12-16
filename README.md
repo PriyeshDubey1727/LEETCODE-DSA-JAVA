@@ -17,6 +17,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0735-asteroid-collision](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -163,6 +164,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Matrix
 |  |
 | ------- |
@@ -177,6 +179,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -209,6 +212,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Tree
 |  |
 | ------- |
@@ -229,6 +233,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -248,4 +253,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
+## Bitmask
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
