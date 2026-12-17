@@ -26,6 +26,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [1441-build-an-array-with-stack-operations](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1472-design-browser-history](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2126-destroying-asteroids](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2126-destroying-asteroids) |
 | [2256-minimum-average-difference](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
@@ -165,10 +166,12 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0518-coin-change-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Matrix
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Recursion
 |  |
 | ------- |
