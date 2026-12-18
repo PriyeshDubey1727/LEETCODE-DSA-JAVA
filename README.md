@@ -12,6 +12,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
+| [0120-triangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
@@ -163,6 +164,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0042-trapping-rain-water](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
+| [0120-triangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
