@@ -118,6 +118,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -141,6 +142,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1352-product-of-the-last-k-numbers) |
+| [3894-traffic-signal-color](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -150,6 +152,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [2296-design-a-text-editor](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2296-design-a-text-editor) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
