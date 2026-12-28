@@ -16,6 +16,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0085-maximal-rectangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0120-triangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
+| [0216-combination-sum-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0216-combination-sum-iii) |
 | [0322-coin-change](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0494-target-sum) |
@@ -200,6 +201,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0039-combination-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0494-target-sum) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Binary Search
