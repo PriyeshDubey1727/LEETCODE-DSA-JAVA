@@ -178,6 +178,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0120-triangle](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0509-fibonacci-number) |
@@ -257,6 +258,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [0078-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0078-subsets) |
+| [0338-counting-bits](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0338-counting-bits) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Knapsack Problem
 |  |
