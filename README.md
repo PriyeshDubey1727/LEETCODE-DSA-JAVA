@@ -292,4 +292,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
