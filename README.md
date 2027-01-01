@@ -211,6 +211,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -296,4 +297,8 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
