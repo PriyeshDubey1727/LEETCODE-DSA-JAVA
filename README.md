@@ -57,6 +57,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0496-next-greater-element-i](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0496-next-greater-element-i) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/3842-toggle-light-bulbs) |
@@ -119,6 +120,7 @@ Java solutions to LeetCode problems, focusing on DSA concepts, problem-solving p
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0402-remove-k-digits](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/0402-remove-k-digits) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PriyeshDubey1727/LEETCODE-DSA-JAVA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
